@@ -1,0 +1,281 @@
+
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background: linear-gradient(to right, #d6eaff, #f4f9ff);
+    color: #333;
+}
+
+html {
+    font-size: 18px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 40px;
+}
+
+/* Navigation */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: white;
+    border-bottom: 1px solid #ccc;
+}
+
+.logo-container img {
+    width: 70px;
+}
+
+.menu a {
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #333;
+    margin: 0 20px;
+}
+
+/* Tabellen */
+table {
+    border-collapse: collapse;
+    margin: 30px auto;
+    width: 80%;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #0077ff;
+    color: white;
+}
+
+/* Social Media Bereich */
+.social-container {
+    text-align: center;
+    margin-top: 80px;
+    padding: 40px 20px;
+}
+
+.social-container p {
+    color: gray;
+    margin-bottom: 30px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.social-btn {
+    text-decoration: none;
+    background-color: #0077ff;
+    color: white;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 5px;
+    width: 200px;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    margin-top: 80px;
+    background-color: #012a58;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Alles nur für die Schnupperlehren-Seite */
+body.schnupperlehren .nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #d7e6ff;
+}
+
+body.schnupperlehren .nav-container .logo img {
+    height: 50px;
+}
+
+body.schnupperlehren .menu a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+body.schnupperlehren .menu a:hover {
+    color: #ffd700;
+}
+
+/* Titelbereich */
+body.schnupperlehren .page-header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #2d2a63, #3b82f6);
+    color: white;
+}
+
+body.schnupperlehren .page-header h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+body.schnupperlehren .page-header p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Hauptinhalt */
+body.schnupperlehren .content {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Design-Button */
+.design-button {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 15px;
+    background: linear-gradient(135deg, #4CAF50, #2E8B57);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.design-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    background: linear-gradient(135deg, #45a049, #26734d);
+}
+
+.cv-slide {
+    background-color: #ffffff;
+    border: 2px solid #0077ff;
+    border-radius: 15px;
+    padding: 40px 20px;
+    text-align: center;
+    margin: 40px auto;
+    max-width: 600px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cv-slide:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.cv-slide p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+.about-container {
+    background-color: #ffffff;
+    border: 2px solid #0077ff;
+    border-radius: 15px;
+    padding: 40px 30px;
+    margin: 40px auto;
+    max-width: 700px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.about-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.about-container h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+.about-container p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.about-container p strong {
+    color: #0077ff;
+}
+
+.about-container p:hover {
+    background-color: #f0f8ff;
+    border-radius: 6px;
+    padding: 5px;
+    transition: 0.3s;
+}
+
+.h2-home {
+    text-align: center;
+}
+
+.email-home {
+    text-align: center;
+}
+
+.button-home {
+    text-align: center;
+}
+
+/* Responsivität für kleinere Bildschirme */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu {
+        margin-top: 10px;
+    }
+
+    .menu a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .about-container {
+        padding: 30px 20px;
+        margin: 30px 15px;
+    }
+}
+
+@media (max-width: 500px) {
+    .cv-slide {
+        padding: 30px 15px;
+    }
+
+    .design-button {
+        width: 100%;
+    }
+}
+
+
+
+
+

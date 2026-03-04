@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Luc Durville</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="icon" href="../img/images.jpg" type="image/x-icon">
+</head>
+
+
+<body>
+    <div class="nav-container">
+        <div class="logo-container">
+            <a href="index.html" class="logo">
+                <img src="./img/images.jpg" alt="isol">
+            </a>
+        </div>
+
+        <div class="menu">
+            <a href="./index.html">Home</a>
+            <a href="./html/Schnupperlehren.html">Schnupperlehren</a>
+            <a href="./html/Lebenslauf.html">Lebenslauf</a>
+            <a href="./html/Social_Media.html">Social Media</a>
+        </div>
+    </div>
+   <h2 class="h2-home">Email:</h2> <p class="email-home">l.d.durville@gmail.com</p>
+
+    <h1>Luc Durville</h1>
+
+    <h2 class="h2-home">Persönliche Daten:</h2>
+
+    <table>
+        <tr>
+            <td>Wohnort:</td>
+            <td>Zürich</td>
+        </tr>
+        <tr>
+            <td>Alter:</td>
+            <td>14 Jahre</td>
+        </tr>
+        <tr>
+            <td>Grösse:</td>
+            <td>175 cm</td>
+        </tr>
+        <tr>
+            <td>Gewicht:</td>
+            <td>58 kg</td>
+        </tr>
+    </table>
+
+    
+    <div class="about-container">
+        <h2 class="h2-home">Über mich:</h2> 
+        <p>Mein Name ist Luc Durville und ich wohne in Zürich im Kreis 8.</p>
+        <p>Meine Lieblingsfächer sind Naturwissenschaften, Geographie, Mathematik und Englisch.</p> 
+        <p>In meiner Freizeit beschäftige ich mich gerne mit Computern und Technik. Ausserdem koche ich gerne und treibe viel Sport.</p> 
+        <p>Zurzeit besuche ich die 2. Sekundarstufe an der Hirslanden Sekundarschule.</p> 
+        <p>Meine Mutter stammt aus Österreich, und mein Vater hat Schweizer und französische Wurzeln.</p>
+    </div>
+
+    <h2 class="h2-home">Schulnoten:</h2>
+
+    <table>
+        <tr>
+            <th>Fach</th>
+            <th>Note</th>
+        </tr>
+        <tr>
+            <td>Mathe</td>
+            <td>4.5</td>
+        </tr>
+        <tr>
+            <td>Geometrie</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>Deutsch</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>NT</td>
+            <td>5.5</td>
+        </tr>
+        <tr>
+            <td>Französisch</td>
+            <td>4.5</td>
+        </tr>
+        <tr>
+            <td>Geographie</td>
+            <td>5.5</td>
+        </tr>
+        <tr>
+            <td>Englisch</td>
+            <td>5.5</td>
+        </tr>
+        <tr>
+            <td>Geschichte</td>
+            <td>5.5</td>
+        </tr>
+    </table>
+
+    <h2 class="h2-home">Foto anzeigen:</h2>
+
+    <button onclick="zeigen()" class="button-home">Klick mich</button>
+
+    <br><br>
+
+    <img id="bild"
+        src="./img/images.jpg"
+        style="display:none;">
+
+    <script>
+        function zeigen() {
+            var bild = document.getElementById("bild");
+
+            if (bild.style.display == "none") {
+                bild.style.display = "block";
+            } else {
+                bild.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+</html>
